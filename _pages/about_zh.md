@@ -28,7 +28,6 @@ lang: zh-CN
 - *2026.11*, 🎉🎉 获重庆邮电大学博士研究生一等学业奖学金。
 - *2026.05*, 🎉🎉 我们的论文被 _IEEE Transactions on Image Processing (TIP)_ 接收。[[Github](https://github.com/SE-hash/HCFace)][[论文](https://doi.org/10.1109/TIP.2026.3689413)]
 - *2025.12*, 🎉🎉 获“挑战杯”全国大学生课外学术科技作品竞赛全国三等奖。
-- *2025.06*, 🎉🎉 获“挑战杯”重庆市大学生课外学术科技作品竞赛省级特等奖。
 
 <span class='anchor' id='educations'></span>
 

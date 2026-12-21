@@ -29,7 +29,6 @@ redirect_from:
 - *2026.11*, 🎉🎉 I received the First-Class Academic Scholarship for Doctoral Students from Chongqing University of Posts and Telecommunications.
 - *2026.05*, 🎉🎉 Our paper was accepted by _IEEE Transactions on Image Processing(TIP)_. [[Github](https://github.com/SE-hash/HCFace)][[Paper](https://doi.org/10.1109/TIP.2026.3689413)]
 - *2025.12*, 🎉🎉 Happy to get "Challenge Cup" National College Student Extracurricular Academic and Technological Works Competition, National Thrid Prize.
-- *2025.06*, 🎉🎉 Happy to get "Challenge Cup" Chongqing College Student Extracurricular Academic and Technological Works Competition, Provincial Grand Prize.
 
 # 📖 Educations
 - *2025.09 - Now*, Ph.D. student, Computer Science and Technology, Chongqing University of Posts and Telecommunications, Chongqing, China.
