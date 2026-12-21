@@ -42,6 +42,7 @@ redirect_from:
 - *2023.01 - 2023.12*, An English Exploration Park Based on Air Handwriting Interaction, With four national-level awards and three provincial-level awards.
 
 # 🚩 Competitions 
+- *2026.12*, National Third Prize, 23rd “Huawei Cup” National Postgraduate Mathematical Modeling Contest.
 - *2025.12*, "Challenge Cup" National College Student Extracurricular Academic and Technological Works Competition, National Thrid Prize.
 - *2025.06*, "Challenge Cup" Chongqing College Student Extracurricular Academic and Technological Works Competition, Provincial Grand Prize.
 - *2024.12*, THE 6TH DIGIX GLOBAL AI CHALLENGE, National Second Prize.
@@ -57,6 +58,7 @@ redirect_from:
 - *2023.05*, The 16th Chinese Collegiate Computing Competition, Provincial Second Prize.
 
 # 🏆 Honors and Awards
+- *2026.11.30*, First-Class Academic Scholarship for Doctoral Students, Chongqing University of Posts and Telecommunications.
 - *2025.12*, The First-Class Academic Scholarship for Doctoral Students of the year 2025, offered by Chongqing University of Posts and Telecommunications.
 - *2025.02*, The Excellent Student Cadre offered by Chongqing University of Posts and Telecommunications.
 - *2024.10*, The Second Scholarship offered by Chongqing University of Posts and Telecommunications.
